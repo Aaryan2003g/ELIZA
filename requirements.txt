@@ -1,0 +1,18 @@
+# ELIZA Project - Python Requirements
+# 
+# This project uses only Python standard library
+# No external dependencies required!
+#
+# Python Version: 3.6+
+#
+# Standard library modules used:
+# - re (regular expressions)
+# - random (response selection)
+# - sys (command-line interface)
+#
+# For development/testing (optional):
+# - pytest>=7.0.0 (for unit testing)
+# - black>=22.0.0 (for code formatting)
+# - flake8>=4.0.0 (for linting)
+
+# No installation required for basic usage!
